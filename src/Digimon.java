@@ -5,6 +5,7 @@ public class Digimon {
     private int defense;
     private int life;
     private Type type;
+    private Digievolucion digievolucion;
 
     public Digimon(){
 
@@ -36,6 +37,10 @@ public class Digimon {
 
     public Type getType(){
         return type;
+    }
+
+    public Digievolucion getDigievolucion(){
+        return digievolucion;
     }
 
     public void Danio(int danio) {

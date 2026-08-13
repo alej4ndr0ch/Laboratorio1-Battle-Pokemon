@@ -20,9 +20,7 @@ public class Main {
 
         controlador.mostrarDigimonsDisponibles();
 
-        System.out.println(
-            "\n" + nombre1 + ", selecciona un Digimon:"
-        );
+        System.out.println("\n" + nombre1 + ", selecciona un Digimon:");
 
         int opcion1 = scanner.nextInt();
 
